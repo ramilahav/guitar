@@ -1,7 +1,7 @@
 {
- "lastBreak": "2026-12-02",
+ "lastBreak": "2026-12-03",
  "lastBreakType": "חיסור",
- "checkedAt": "2026-12-02T09:42:48Z",
+ "checkedAt": "2026-12-03T08:15:03Z",
  "source": "webtop-email",
  "vacations": [
   {
@@ -11,6 +11,11 @@
   }
  ],
  "resets": [
+  {
+   "date": "2026-12-03",
+   "type": "חיסור",
+   "note": "שיעור 1"
+  },
   {
    "date": "2026-12-02",
    "type": "חיסור",
