@@ -1,7 +1,7 @@
 {
- "lastBreak": "2026-12-13",
+ "lastBreak": "2026-12-15",
  "lastBreakType": "איחור",
- "checkedAt": "2026-12-14T09:32:19Z",
+ "checkedAt": "2026-12-15T08:14:37Z",
  "source": "webtop-email",
  "vacations": [
   {
@@ -11,6 +11,11 @@
   }
  ],
  "resets": [
+  {
+   "date": "2026-12-15",
+   "type": "איחור",
+   "note": "שיעור 1"
+  },
   {
    "date": "2026-12-13",
    "type": "איחור",
